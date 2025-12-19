@@ -1,0 +1,7 @@
+{
+  "name": "6Hats Thinking",
+  "description": "An interactive decision-making tool based on Edward de Bono's Six Thinking Hats method, powered by Gemini AI to provide multi-perspective analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
